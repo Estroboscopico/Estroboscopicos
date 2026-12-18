@@ -4,13 +4,22 @@
     "suscriptores": 0,
     "videos_largos": [
         {
+            "id": "emzh9zlB_cg",
+            "titulo": "2,000 Years of Saving Appearances ⭕🪐#Physics #Astronomy #IsaacNewton #HistoryOfScience",
+            "url": "https://www.youtube.com/watch?v=emzh9zlB_cg",
+            "vistas": 7,
+            "duracion": 537,
+            "fecha_publicacion": null,
+            "miniatura": "https://i.ytimg.com/vi/emzh9zlB_cg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCg3ZS5Fd2F6Oh2GUsQrEHfvrVHjQ"
+        },
+        {
             "id": "MZWJ31M8HFk",
             "titulo": "Why Does the Apple Fall and Not the Moon? How Isaac Newton United Heaven and Earth 🍎🌙 #Physics #N...",
             "url": "https://www.youtube.com/watch?v=MZWJ31M8HFk",
             "vistas": 19,
             "duracion": 404,
             "fecha_publicacion": null,
-            "miniatura": "https://i.ytimg.com/vi_lc/MZWJ31M8HFk/hq720_en-US.jpg?sqp=COTGjtkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9NWldKMzFNOEhGay9ocWRlZmF1bHQuanBn&rs=AOn4CLAFdNP94YD58txBeChI3Nr_4KaSKA"
+            "miniatura": "https://i.ytimg.com/vi_lc/MZWJ31M8HFk/hq720_en-US.jpg?sqp=COTpk9kG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9NWldKMzFNOEhGay9ocWRlZmF1bHQuanBn&rs=AOn4CLBmvpkSh-SxtYkOz-KvT7Eds6_78g"
         },
         {
             "id": "G1mqDVcqC7w",
@@ -19,16 +28,16 @@
             "vistas": 122,
             "duracion": 1434,
             "fecha_publicacion": null,
-            "miniatura": "https://i.ytimg.com/vi_lc/G1mqDVcqC7w/hq720_en-US.jpg?sqp=COTGjtkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9HMW1xRFZjcUM3dy9ocWRlZmF1bHQuanBn&rs=AOn4CLBR22-SGEpW4fEFBuAfD3auEtbMpA"
+            "miniatura": "https://i.ytimg.com/vi_lc/G1mqDVcqC7w/hq720_en-US.jpg?sqp=COTpk9kG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9HMW1xRFZjcUM3dy9ocWRlZmF1bHQuanBn&rs=AOn4CLBDdzMrPqn_uHWRkKZ_r-jepixNKA"
         },
         {
             "id": "9IZXHOmiYlM",
-            "titulo": "The Secret War of Calculus: Newton, Leibniz, and Science's Ugliest Feud 📉⚔️ #Mathematics",
+            "titulo": "La guerra secreta del cálculo: Newton, Leibniz y la disputa más fea de la ciencia 📉⚔️ #Matemáticas",
             "url": "https://www.youtube.com/watch?v=9IZXHOmiYlM",
             "vistas": 59,
             "duracion": 397,
             "fecha_publicacion": null,
-            "miniatura": "https://i.ytimg.com/vi_lc/9IZXHOmiYlM/hq720_en-US.jpg?sqp=COTGjtkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS85SVpYSE9taVlsTS9ocWRlZmF1bHQuanBn&rs=AOn4CLCRJG3BO58FBM8k1--l8sCQnXZyDQ"
+            "miniatura": "https://i.ytimg.com/vi_lc/9IZXHOmiYlM/hq720_en-US.jpg?sqp=COTpk9kG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS85SVpYSE9taVlsTS9ocWRlZmF1bHQuanBn&rs=AOn4CLBcM7yHFL_2yR19mfETvdfQYmJq8w"
         },
         {
             "id": "yCeRm4eMpAs",
@@ -37,7 +46,7 @@
             "vistas": 54,
             "duracion": 398,
             "fecha_publicacion": null,
-            "miniatura": "https://i.ytimg.com/vi_lc/yCeRm4eMpAs/hq720_en-US.jpg?sqp=COTGjtkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS95Q2VSbTRlTXBBcy9ocWRlZmF1bHQuanBn&rs=AOn4CLDzLn0z2jGIg5nwkT6-hA4fJz2dTg"
+            "miniatura": "https://i.ytimg.com/vi_lc/yCeRm4eMpAs/hq720_en-US.jpg?sqp=COTpk9kG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS95Q2VSbTRlTXBBcy9ocWRlZmF1bHQuanBn&rs=AOn4CLC-EBVdqatyIqI7LaVZ7mnUD1UdLA"
         },
         {
             "id": "b0IWmGF_le0",
@@ -46,11 +55,11 @@
             "vistas": 244,
             "duracion": 1455,
             "fecha_publicacion": null,
-            "miniatura": "https://i.ytimg.com/vi_lc/b0IWmGF_le0/hq720_en-US.jpg?sqp=COTGjtkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9iMElXbUdGX2xlMC9ocWRlZmF1bHQuanBn&rs=AOn4CLDwsMpRpt3THk3Tf_ELtRDvQSjZBg"
+            "miniatura": "https://i.ytimg.com/vi_lc/b0IWmGF_le0/hq720_en-US.jpg?sqp=COTpk9kG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9iMElXbUdGX2xlMC9ocWRlZmF1bHQuanBn&rs=AOn4CLBr3ewwB5A1q8AZzczwC2ZomKqJ4g"
         },
         {
             "id": "ol1tXWfXcJw",
-            "titulo": "Mass. Weight or mass? The big deception ⚖️ #Physics #Mass #Inertia #HiggsField #sciencecommunication",
+            "titulo": "Masa. ¿Peso o masa? El gran engaño ⚖️    #Física #Masa #Inercia #CampoDeHiggs #divulgacióncientífica",
             "url": "https://www.youtube.com/watch?v=ol1tXWfXcJw",
             "vistas": 26,
             "duracion": 411,
@@ -64,7 +73,7 @@
             "vistas": 1300,
             "duracion": 1793,
             "fecha_publicacion": null,
-            "miniatura": "https://i.ytimg.com/vi_lc/GJDlwIL9a-o/hq720_en.jpg?sqp=COTGjtkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9HSkRsd0lMOWEtby9ocWRlZmF1bHQuanBn&rs=AOn4CLAgRmzXplztxx3EI1ROk7nW63iJOA"
+            "miniatura": "https://i.ytimg.com/vi_lc/GJDlwIL9a-o/hq720_en.jpg?sqp=COTpk9kG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9HSkRsd0lMOWEtby9ocWRlZmF1bHQuanBn&rs=AOn4CLBUAF8O1s3DkcLMb5uRGRBx0D2OpA"
         },
         {
             "id": "ilHlB9gLDxo",
@@ -136,7 +145,7 @@
             "vistas": 96,
             "duracion": 348,
             "fecha_publicacion": null,
-            "miniatura": "https://i.ytimg.com/vi_lc/3XotsVVBm-A/hq720_en.jpg?sqp=COTGjtkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS8zWG90c1ZWQm0tQS9ocWRlZmF1bHQuanBn&rs=AOn4CLCKU_W2Px_1lBBELqjWfCNe1pwY3A"
+            "miniatura": "https://i.ytimg.com/vi_lc/3XotsVVBm-A/hq720_en.jpg?sqp=COTpk9kG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS8zWG90c1ZWQm0tQS9ocWRlZmF1bHQuanBn&rs=AOn4CLAOUtgpMmAKK_acfWdlWwV0JI2WDA"
         }
     ],
     "shorts": [
@@ -187,7 +196,7 @@
         },
         {
             "id": "rGVTDRAutL0",
-            "titulo": "Why Does an Apple Fall But the Moon Stays Up There? How Newton Connected Heaven and Earth 🍎🌙",
+            "titulo": "¿Por qué cae una manzana pero la Luna sigue ahí arriba? Cómo Newton unió el cielo y la Tierra 🍎🌙",
             "url": "https://www.youtube.com/shorts/rGVTDRAutL0",
             "vistas": null,
             "duracion": null,
@@ -196,7 +205,7 @@
         },
         {
             "id": "Yf6uQJXKnNY",
-            "titulo": "An Unrecognizable Ocean and New Mathematics: The Challenge of Predicting Extreme Storms #Physics ...",
+            "titulo": "Un océano irreconocible y nuevas matemáticas: el reto de predecir tormentas extremas #Física #otis",
             "url": "https://www.youtube.com/shorts/Yf6uQJXKnNY",
             "vistas": null,
             "duracion": null,
@@ -232,7 +241,7 @@
         },
         {
             "id": "HBNChh3OE9Y",
-            "titulo": "No extinguisher and zero shear: The lethal combo that triggered Hurricane Otis 🌀🔥#Physics #Hurric...",
+            "titulo": "Sin extintor y sin cizalladura: el combo letal que disparó al huracán Otis 🌀🔥#Física #HuracánOtis",
             "url": "https://www.youtube.com/shorts/HBNChh3OE9Y",
             "vistas": null,
             "duracion": null,
@@ -241,7 +250,7 @@
         },
         {
             "id": "FvqYslyhebo",
-            "titulo": "Over 200 km/h churning the sea to no avail: the physics of density behind the rigid thermocline",
+            "titulo": "Más de 200 km/h agitando el mar sin éxito: la física de la densidad detrás de la termoclina rígida",
             "url": "https://www.youtube.com/shorts/FvqYslyhebo",
             "vistas": null,
             "duracion": null,
@@ -250,7 +259,7 @@
         },
         {
             "id": "9W5ULBhOYCM",
-            "titulo": "Why didn't Hurricane Otis die out? Upwelling and the anomalous ocean thermocline 🌀🌊 #Otis",
+            "titulo": "¿Por qué no se apagó el huracán Otis? El afloramiento y la termoclina anómala del océano 🌀🌊 #Otis",
             "url": "https://www.youtube.com/shorts/9W5ULBhOYCM",
             "vistas": null,
             "duracion": null,
@@ -268,7 +277,7 @@
         },
         {
             "id": "VjDOU3okdm8",
-            "titulo": "The blind spot of mathematics: when weather forecasting meets the unpredictable",
+            "titulo": "El punto ciego de las matemáticas: cuando la predicción meteorológica se enfrenta a lo imprevisible",
             "url": "https://www.youtube.com/shorts/VjDOU3okdm8",
             "vistas": null,
             "duracion": null,
@@ -277,7 +286,7 @@
         },
         {
             "id": "YxzSHZOmNtE",
-            "titulo": "Why hurricanes hit Mexico and are stillborn at the equator 🌀📍",
+            "titulo": "por qué los huracanes golpean a México y nacen muertos en el ecuador 🌀📍",
             "url": "https://www.youtube.com/shorts/YxzSHZOmNtE",
             "vistas": null,
             "duracion": null,
@@ -295,7 +304,7 @@
         },
         {
             "id": "ScTw25XR1fg",
-            "titulo": "The Coriolis Effect and the birth of a vortex 🌀🔄#Physics #Meteorology #Hurricanes #CoriolisEffect",
+            "titulo": "El efecto Coriolis y el nacimiento de un vórtice 🌀🔄#Física #Meteorología #Huracanes #EfectoCoriolis",
             "url": "https://www.youtube.com/shorts/ScTw25XR1fg",
             "vistas": null,
             "duracion": null,
@@ -358,7 +367,7 @@
         },
         {
             "id": "4Gy5JZFXFFs",
-            "titulo": "Why a hot bathtub doesn't form a hurricane: The secret of the 50-meter depth 🛁🌀",
+            "titulo": "¿Por qué una bañera caliente no forma un huracán? El secreto de los 50 metros de profundidad 🛁🌀",
             "url": "https://www.youtube.com/shorts/4Gy5JZFXFFs",
             "vistas": null,
             "duracion": null,
@@ -367,7 +376,7 @@
         },
         {
             "id": "8Q1Y3QSoWh8",
-            "titulo": "The Carnot Heat Engine: Why the Sea Needs 26.5 Degrees to Ignite a Hurricane 🌀🔥#physics",
+            "titulo": "La máquina térmica de Carnot: por qué el mar necesita 26.5 grados para encender un huracán 🌀🔥#física",
             "url": "https://www.youtube.com/shorts/8Q1Y3QSoWh8",
             "vistas": null,
             "duracion": null,
@@ -412,7 +421,7 @@
         },
         {
             "id": "MR5f22xIjM4",
-            "titulo": "El Teorema Fundamental del Cálculo: cuando las áreas y las derivadas se unen 📈✨#Matemáticas #Cálculo",
+            "titulo": "The Fundamental Theorem of Calculus: When areas and derivatives unite 📈✨#Mathematics #Calculus",
             "url": "https://www.youtube.com/shorts/MR5f22xIjM4",
             "vistas": null,
             "duracion": null,
@@ -466,7 +475,7 @@
         },
         {
             "id": "7qurlAqAIt0",
-            "titulo": "La fascinante historia de los vectores: de Hamilton y Grassmann a J. Willard Gibbs 📜⚙️#Matemáticas",
+            "titulo": "The fascinating history of vectors: from Hamilton and Grassmann to J. Willard Gibbs 📜⚙️#Mathematics",
             "url": "https://www.youtube.com/shorts/7qurlAqAIt0",
             "vistas": null,
             "duracion": null,
@@ -565,7 +574,7 @@
         },
         {
             "id": "Ybm2TF9hC3E",
-            "titulo": "El verdadero poder de F=ma: por qué Newton lo cambió todo 🍎🚀 #Física #LeyesDeNewton #Ciencia",
+            "titulo": "The True Power of F=ma: Why Newton Changed Everything 🍎🚀 #Physics #NewtonsLaws #Science",
             "url": "https://www.youtube.com/shorts/Ybm2TF9hC3E",
             "vistas": null,
             "duracion": null,
@@ -574,7 +583,7 @@
         },
         {
             "id": "43HSPDDBcx8",
-            "titulo": "Extraterrestrial DANAs! #Physics #DANA #Astronomy #Planets #Thermodynamics #SolarSystem #Science",
+            "titulo": "¡DANAS extraterrestres! #Física #DANA #Astronomía #Planetas #Termodinámica #SistemaSolar #Ciencia",
             "url": "https://www.youtube.com/shorts/43HSPDDBcx8",
             "vistas": null,
             "duracion": null,
@@ -601,7 +610,7 @@
         },
         {
             "id": "BI9WudLv_qk",
-            "titulo": "Overshooting tops: When clouds pierce the sky like a battering ram #Physics",
+            "titulo": "Cimas penetrantes (Overshooting tops): cuando las nubes perforan el cielo como un ariete #Física",
             "url": "https://www.youtube.com/shorts/BI9WudLv_qk",
             "vistas": null,
             "duracion": null,
@@ -619,7 +628,7 @@
         },
         {
             "id": "17eExpOUMHs",
-            "titulo": "¡COCHE MORTAL! EN UNA DANA 🚗🌊 #Física #DANA #Inundaciones",
+            "titulo": "DEATH TRAP! CARS IN A FLASH FLOOD 🚗🌊 #Physics #FlashFlood #Flooding",
             "url": "https://www.youtube.com/shorts/17eExpOUMHs",
             "vistas": null,
             "duracion": null,
@@ -628,7 +637,7 @@
         },
         {
             "id": "vBZE1Uc_UOY",
-            "titulo": "El río perezoso y las ondas de Rossby 🌍〰️  #DANA #OndasDeRossby",
+            "titulo": "The Lazy River and Rossby Waves 🌍〰️ #DANA #RossbyWaves",
             "url": "https://www.youtube.com/shorts/vBZE1Uc_UOY",
             "vistas": null,
             "duracion": null,
@@ -646,7 +655,7 @@
         },
         {
             "id": "8Z4mnr3rQ1I",
-            "titulo": "¡EXTIRPANDO MITOS!     #Meteorología #DANA #TormentasSolares #ElNiño #Ciencia #MitosDelClima #Shorts",
+            "titulo": "DEBUNKING MYTHS! #Meteorology #DANA #SolarStorms #ElNiño #Science #ClimateMyths #Shorts",
             "url": "https://www.youtube.com/shorts/8Z4mnr3rQ1I",
             "vistas": null,
             "duracion": null,
@@ -655,7 +664,7 @@
         },
         {
             "id": "RYRNnkwVA_Q",
-            "titulo": "The nightly terror of DANA: why the worst storms strike while you sleep 🌑⛈️#Physics #DANA",
+            "titulo": "El terror nocturno de la DANA:por qué las peores tormentas atacan mientras duermes 🌑⛈️#Física #DANA",
             "url": "https://www.youtube.com/shorts/RYRNnkwVA_Q",
             "vistas": null,
             "duracion": null,
@@ -664,7 +673,7 @@
         },
         {
             "id": "q009uVXHfFA",
-            "titulo": "¿Forzamiento orográfico?    #Geografía #DANA #ForzamientoOrográfico #Levante #Meteorología #Ciencia",
+            "titulo": "Orographic forcing? #Geography #DANA #OrographicForcing #Levante #Meteorology #Science",
             "url": "https://www.youtube.com/shorts/q009uVXHfFA",
             "vistas": null,
             "duracion": null,
@@ -682,7 +691,7 @@
         },
         {
             "id": "RH9-jlVlI3w",
-            "titulo": "¿2,5 millones de Julios por kilo?    #Física #CalorLatente #DANA #Termodinámica #Meteorología #NASA",
+            "titulo": "2.5 million Joules per kilo? #Physics #LatentHeat #DANA #Thermodynamics #Meteorology #NASA",
             "url": "https://www.youtube.com/shorts/RH9-jlVlI3w",
             "vistas": null,
             "duracion": null,
@@ -691,7 +700,7 @@
         },
         {
             "id": "0XymUq2HJlk",
-            "titulo": "Aceite hirviendo en una bañera de hielo: la violenta física de una DANA 🌋🧊",
+            "titulo": "Boiling oil in an ice bath: the violent physics of a DANA 🌋🧊",
             "url": "https://www.youtube.com/shorts/0XymUq2HJlk",
             "vistas": null,
             "duracion": null,
@@ -718,7 +727,7 @@
         },
         {
             "id": "21FxA0LICYc",
-            "titulo": "Where does the term \"cold drop\" come from? The German origin you didn't know. #Weather #DANA #Col...",
+            "titulo": "¿De dónde viene la palabra \"gota fría\"? El origen alemán que no sabías. #Clima #DANA #GotaFría",
             "url": "https://www.youtube.com/shorts/21FxA0LICYc",
             "vistas": null,
             "duracion": null,
@@ -745,7 +754,7 @@
         },
         {
             "id": "7JRYyskvpkw",
-            "titulo": "Espionaje algorítmico #Matemáticas #NavierStokes #InteligenciaArtificial #Física #Ciencia #Algoritmo",
+            "titulo": "Algorithmic Espionage #Mathematics #NavierStokes #ArtificialIntelligence #Physics #Science #Algor...",
             "url": "https://www.youtube.com/shorts/7JRYyskvpkw",
             "vistas": null,
             "duracion": null,
@@ -772,7 +781,7 @@
         },
         {
             "id": "CCgSPUYpEqI",
-            "titulo": "El río de aire invisible: la brutal colisión que desata caos🌪️❄️ #Meteorología #CorrienteEnChorro",
+            "titulo": "The invisible river of air: the brutal collision that unleashes chaos🌪️❄️ #Meteorology #JetStream",
             "url": "https://www.youtube.com/shorts/CCgSPUYpEqI",
             "vistas": null,
             "duracion": null,
@@ -799,7 +808,7 @@
         },
         {
             "id": "ofEN7n_rw14",
-            "titulo": "¿Cómo tiembla Marte si no tiene placas tectónicas? 🔴🪐",
+            "titulo": "How does Mars shake if it has no tectonic plates? 🔴🪐",
             "url": "https://www.youtube.com/shorts/ofEN7n_rw14",
             "vistas": null,
             "duracion": null,
@@ -844,7 +853,7 @@
         },
         {
             "id": "3MhVyfpJfKU",
-            "titulo": "El fenómeno de película de terror #Física #Licuefacción #Terremotos #IngenieríaCivil #Geofísica",
+            "titulo": "The horror movie phenomenon #Physics #Liquefaction #Earthquakes #CivilEngineering #Geophysics",
             "url": "https://www.youtube.com/shorts/3MhVyfpJfKU",
             "vistas": null,
             "duracion": null,
@@ -862,7 +871,7 @@
         },
         {
             "id": "apPEQU4OR80",
-            "titulo": "The African Plate is Pushing #Physics #Earthquakes #Granada #Geology #Seismology #Geophysics #Shorts",
+            "titulo": "La placa Africana Presiona     #Física #Terremotos #Granada #Geología #Sismología #Geofísica #Shorts",
             "url": "https://www.youtube.com/shorts/apPEQU4OR80",
             "vistas": null,
             "duracion": null,
@@ -916,7 +925,7 @@
         },
         {
             "id": "V0W63RiV54A",
-            "titulo": "Escala de Mercalli  #Física #Terremotos #EscalaDeMercalli #Sismología #Ciencia #Geofísica #Shorts",
+            "titulo": "Mercalli Scale #Physics #Earthquakes #MercalliScale #Seismology #Science #Geophysics #Shorts",
             "url": "https://www.youtube.com/shorts/V0W63RiV54A",
             "vistas": null,
             "duracion": null,
@@ -934,7 +943,7 @@
         },
         {
             "id": "AglNWAEyrq0",
-            "titulo": "From 3D chaos to the exact earthquake epicenter. #Seismology #ScienceCommunication #Geophysics",
+            "titulo": "Del caos tridimensional al punto exacto del terremoto. #Sismología #DivulgaciónCientífica #Geofísica",
             "url": "https://www.youtube.com/shorts/AglNWAEyrq0",
             "vistas": null,
             "duracion": null,
@@ -970,7 +979,7 @@
         },
         {
             "id": "y9lioKL3G4E",
-            "titulo": "¿Qué destruye realmente un edificio en un terremoto? 🏙️💥 #OndasSísmicas #Shorts #Física #Terremotos",
+            "titulo": "What actually destroys a building in an earthquake? 🏙️💥 #SeismicWaves #Shorts #Physics #Earthquakes",
             "url": "https://www.youtube.com/shorts/y9lioKL3G4E",
             "vistas": null,
             "duracion": null,
